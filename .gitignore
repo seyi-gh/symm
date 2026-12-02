@@ -8,3 +8,5 @@
 # Trash files
 symm
 .temp.context.txt
+# Build objects
+*.o
